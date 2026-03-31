@@ -2,7 +2,7 @@
 
 Running [Microsoft's BitNet](https://github.com/microsoft/BitNet) via [Astro](https://astro.build/), [React](https://react.dev/) & [Electron](https://www.electronjs.org/)!
 
-![image](https://github.com/user-attachments/assets/d8af4105-7ca6-49b6-9b6c-5ead7f332b11)
+<img width="1918" height="1078" alt="image" src="https://github.com/user-attachments/assets/9e200640-b87e-4866-b094-234cfb08b3fc" />
 
 ## Functionality
 
@@ -10,6 +10,9 @@ Running [Microsoft's BitNet](https://github.com/microsoft/BitNet) via [Astro](ht
 * Benchmark BitNet models
 * Calculate BitNet model perplexity
 * Switch between multiple languages
+* Dark mode available (by default)
+* Save state parameters
+* Export chat to tex files
 
 ## How to setup this application
 

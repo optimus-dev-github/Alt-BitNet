@@ -12,7 +12,7 @@ Running [Microsoft's BitNet](https://github.com/microsoft/BitNet) via [Astro](ht
 * Switch between multiple languages
 * Dark mode available (by default)
 * Save state parameters
-* Export chat to tex files
+* Export chat to text files
 
 ## How to setup this application
 

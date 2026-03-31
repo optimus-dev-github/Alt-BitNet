@@ -36,3 +36,4 @@ Note: At the moment only Windows is supported, Linux support may come in the fut
 ---
 
 Prefer to use an installer? Check out the [latest windows releases](https://github.com/grctest/Electron-BitNet/releases)!
+"# Alt-BitNet" 

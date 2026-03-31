@@ -320,6 +320,11 @@ export default function InstructionModel(properties) {
         );
     });
 
+    // Force dark mode (runs once when the component mounts)
+    useEffect(() => {
+        document.documentElement.classList.add("dark");
+    }, []);
+
     useEffect(() => {
         if (!window.electron) return;
         async function getMaxThreads() {
